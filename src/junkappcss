@@ -1,0 +1,67 @@
+.left_item {
+  flex: 1;
+  position: relative;
+}
+/*.ns {*/
+/*  display: flex;*/
+/*  width: 100%;*/
+/*}*/
+.item {
+  /*flex: 0 1 auto;*/
+  /*height: 30em;*/
+  object-fit: fill;
+}
+/*.logo {*/
+/*  !*height: 6em;*!*/
+/*  padding: 1.5em;*/
+/*  will-change: filter;*/
+/*  transition: filter 300ms;*/
+/*}*/
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo_spin {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.box .row {
+  border: 1px dotted grey;
+  height: 20vh;
+}
+.floaty {
+  width: calc(50% - 2px);
+  float: left;
+}
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /*height: 20px;*/
+  /*max-width: 100%;*/
+  /*width: auto;*/
+  /*width: fit-content;*/
+}
+
